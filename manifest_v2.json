@@ -5,9 +5,9 @@
     "name": "赛博修真：腕上真气",
     "description": "这不是一款普通的挂机游戏，你的真实心率就是游戏里的真气！\n\n🧘 【平缓修炼】：静坐摸鱼时，心率平稳，角色自动打坐，缓慢磨死BOSS。\n🏃 【赛博爆气】：原地做几个深蹲，或者狂甩手臂！当心率突破90大关，瞬间进入狂暴状态！全屏红光，伤害暴增10倍，手环疯狂震动，享受一剑斩仙的快感！\n🏆 【境界突破】：练气、筑基、金丹、元婴……消耗灵石突破境界，属性指数级飙升！\n💤 【闭关挂机】：支持离线收益系统。上课/上班没空玩？关掉游戏，角色依然在为你疯狂搬砖攒灵石！\n🖤 【极简极客风】：纯代码像素风绘制，无需任何图片素材，极小体积，极致丝滑，绝对不卡！\n\n👇 【安装说明】：\n本游戏为快应用，请使用 AstroBox 侧载安装。\n\n1. 下载下方 .rpk 文件。\n2. 打开 AstroBox 连接手环。\n3. 选择“安装应用”，选中文件即可。\n   (注：首次进入若未读取到心率，请点击屏幕下方按钮手动“打坐”体验。)",
     "preview": [
-      "media/微信图片_20261212131206_51_60.jpg",
-      "media/微信图片_20261212131207_52_60.jpg",
-      "media/微信图片_20261212131208_53_60.jpg"
+      "media/0e88ca4607346cc340b62e9cbaf3da10.jpg",
+      "media/ad464fcc41bafa205b676c717d51635b.jpg",
+      "media/103ed83d1aa0e1708312b1a15a90982f.jpg"
     ],
     "icon": "media/logo.png.webp",
     "cover": "media/logo.png.jpg",
@@ -20,12 +20,12 @@
   },
   "links": [],
   "downloads": {
-    "xmb9p": {
+    "xmb10p": {
       "version": "1.0.0",
       "file_name": "downloads/com.febthreth.xiuxian.release.1.0.0.rpk",
       "versionCode": 1
     },
-    "xmb10p": {
+    "xmb9p": {
       "version": "1.0.0",
       "file_name": "downloads/com.febthreth.xiuxian.release.1.0.0.rpk",
       "versionCode": 1
